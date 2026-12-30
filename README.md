@@ -56,26 +56,7 @@ All heavy rendering runs on **GitHub-hosted Actions runners** — never inside t
 | **Engine A — Gemini YouTube Automation** | `<GITHUB_OWNER>/gemini-youtube-automation` | Long-form educational video (**16:9**) + companion promotional **Short** |
 | **Engine B — Verticals v3** | `<GITHUB_OWNER>/youtube-shorts-pipeline` | Research-driven vertical **Shorts (9:16)** with fallback image chain |
 
----
-
-<h2 id="brand-motion">Brand & Motion Assets</h2>
-
-<table width="100%">
-  <tr>
-    <td width="160" align="center">
-      <img src="docs/assets/dypol-logo-motion.gif" alt="DYPOL Creator Console animated logo" width="136" />
-    </td>
-    <td>
-      <strong>New DYPOL v2.0 Brand Identity &amp; Lottie Animation</strong><br /><br />
-      The console, favicons (<code>favicon.ico</code>, <code>16×16</code>, <code>32×32</code>), iOS touch icon, Android maskable icon, and PWA manifest (<code>site.webmanifest</code>) all use the new DYPOL geometric play mark.<br /><br />
-      • <strong>Animated GIF preview</strong> (shown left): plays natively inside GitHub READMEs.<br />
-      • <strong>Lottie JSON</strong>: <a href="docs/assets/dypol-logo.lottie.json"><code>docs/assets/dypol-logo.lottie.json</code></a> (Bodymovin v5.7.4, 3.8 KB) — ready for Lottie web/mobile players, landing pages, or docs sites. <em>(GitHub Markdown does not execute JavaScript Lottie players inline, so the animated GIF and pure SVG animations provide live motion directly here.)</em><br />
-      • <strong>Animated SVGs</strong>: <a href="docs/assets/hero-banner.svg"><code>hero-banner.svg</code></a> · <a href="docs/assets/pipeline-flow.svg"><code>pipeline-flow.svg</code></a> · <a href="docs/assets/safeguards-flow.svg"><code>safeguards-flow.svg</code></a> · <a href="docs/assets/pulse-divider.svg"><code>pulse-divider.svg</code></a>
-    </td>
-  </tr>
-</table>
-
----
+<img src="docs/assets/pulse-divider.svg" alt="" width="100%" />
 
 <h2 id="features">Features</h2>
 
@@ -129,7 +110,7 @@ All heavy rendering runs on **GitHub-hosted Actions runners** — never inside t
 
 <h2 id="screenshots">Screenshots</h2>
 
-> Captured from the v2.0 UI running locally in demo mode with the new DYPOL logo.
+> Captured from the v2.0 UI running locally in demo mode.
 
 <table>
   <tr>
@@ -149,7 +130,7 @@ All heavy rendering runs on **GitHub-hosted Actions runners** — never inside t
     </td>
     <td width="50%" align="center">
       <img src="docs/assets/preview-login.png" alt="DYPOL Creator Console Sign In" width="100%" /><br />
-      <sub><strong>Sign In Screen (New Brand Badge)</strong></sub>
+      <sub><strong>Sign In Screen</strong></sub>
     </td>
   </tr>
 </table>
