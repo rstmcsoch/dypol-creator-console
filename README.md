@@ -182,10 +182,10 @@ Demo mode uses an **in-memory backend** implementing the exact same API contract
 ```bash
 cd console
 
-# 1. Create the D1 database and apply the schema + migrations
+# 1. Create the D1 database and apply the schema
 npm run db:create
 npm run db:schema
-npm run db:migrate
+# (upgrading an older database? also run migrations/002.sql through 007.sql sequentially)
 # (update database_id in console/wrangler.toml with your own D1 database UUID)
 
 # 2. Generate your PBKDF2 admin password hash
@@ -236,6 +236,7 @@ dypol-creator-console/
 ├── tests/                        # Automated Node.js & Python test suites
 ├── .github/                      # Hardened CI workflow, Dependabot, issue/PR templates
 ├── LICENSE                       # MIT License
+├── THIRD_PARTY_NOTICES.md        # Third-party attributions (hls.js, fonts)
 ├── CONTRIBUTING.md               # Contributor workflow & guidelines
 ├── CODE_OF_CONDUCT.md            # Contributor Covenant v2.1
 ├── SECURITY.md                   # Responsible disclosure & hardening checklist
@@ -258,8 +259,8 @@ npm --prefix console run preflight
 # JS syntax check
 find console/assets/js console/functions dev -name '*.js' -print0 | xargs -0 -n1 node --check
 
-# Python engine patch tests (requires requests + pyyaml)
-python3 -m pip install requests pyyaml
+# Python engine patch tests (requires requests + pyyaml + pillow)
+python3 -m pip install requests pyyaml pillow
 for f in tests/*.test.py; do python3 "$f"; done
 ```
 
@@ -309,7 +310,7 @@ Contributions, bug reports, documentation improvements, and feature ideas are we
 ## License
 
 Licensed under the **[MIT License](LICENSE)** © 2026 **DYPOL LABS**.
-Third-party notice: bundled `hls.js` (`console/assets/vendor/hls.light-1.7.4.min.mjs`) is licensed under Apache-2.0.
+Third-party components and font attributions are listed in **[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)**.
 
 <img src="docs/assets/pulse-divider.svg" alt="" width="100%" />
 

@@ -40,8 +40,8 @@ find console/assets/js console/functions dev -name '*.js' -print0 | xargs -0 -n1
 # Syntax check Python engine patches
 python3 -m py_compile engines/engine-a-patches/*.py engines/engine-b-patches/*.py
 
-# Run Python engine tests (requires requests + pyyaml)
-pip install requests pyyaml
+# Run Python engine tests (requires requests + pyyaml + pillow)
+pip install requests pyyaml pillow
 python3 tests/engine_a_phase.test.py
 python3 tests/engine_b_handoff.test.py
 python3 tests/workflow_checks.test.py
