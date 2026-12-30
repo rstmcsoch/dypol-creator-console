@@ -1,0 +1,31 @@
+{
+  "name": "DYPOL Creator Console",
+  "short_name": "DYPOL",
+  "description": "Dual-engine AI YouTube automation dashboard by DYPOL LABS — make, review, and publish videos from any device.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#191814",
+  "theme_color": "#191814",
+  "icons": [
+    {
+      "src": "/assets/img/dypol-logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/img/dypol-logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/img/dypol-icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+name: Bug Report
+description: Report a defect in the console UI, API, review player, or engine patches
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **DYPOL Creator Console**!
+        Please do **not** paste secrets, API keys, tokens, or real cookie values.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Console UI (Home / Make / Videos / Settings)
+        - Review Player / HLS Streaming
+        - Backend API / Cloudflare Pages Functions
+        - Engine A patches
+        - Engine B patches
+        - Documentation / Setup
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Environment
+      options:
+        - Production (Cloudflare Pages + D1 + R2)
+        - Local demo mode (node dev/server.js)
+        - Automated test suite
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear summary of the bug and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Tap ...
+        3. See error ...
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device / Browser / Node version
+      placeholder: e.g. Android tablet / Chrome 131 / Node 22

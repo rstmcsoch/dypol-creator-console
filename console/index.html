@@ -7,8 +7,21 @@
   <meta name="description" content="DYPOL Creator Console — make, check and publish YouTube videos. By DYPOL LABS." />
   <meta name="product" content="DYPOL Creator Console" />
   <meta name="author" content="DYPOL LABS" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="DYPOL Creator Console" />
+  <meta property="og:description" content="Dual-engine AI YouTube automation dashboard — make, check, and publish videos from any device." />
+  <meta property="og:url" content="https://dypol-creator-console.pages.dev" />
+  <meta property="og:image" content="/assets/img/dypol-icon-badge.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="DYPOL Creator Console" />
+  <meta name="twitter:description" content="Dual-engine AI YouTube automation dashboard — make, check, and publish videos from any device." />
+  <meta name="twitter:image" content="/assets/img/dypol-icon-badge.png" />
   <title>DYPOL Creator Console</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23F6D451'/%3E%3Cpath d='M12 9.5v13l11-6.5z' fill='%23191814'/%3E%3C/svg%3E" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
   <script src="/assets/js/theme.js"></script>
   <link rel="preload" href="/assets/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin />
@@ -25,8 +38,8 @@
         </button>
     <form class="login__card" id="login-form" autocomplete="off">
       <div class="login__logo">
-        <div class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M8 5.5v13l11-6.5z" fill="#fff"/></svg>
+        <div class="brand-mark">
+          <img class="brand-mark__img" src="/assets/img/dypol-logo-192.png" alt="DYPOL Creator Console logo" width="36" height="36" />
         </div>
         <div>
           <h1>DYPOL Creator Console</h1>
@@ -51,7 +64,7 @@
         <div class="callout" id="login-error" hidden></div>
       </div>
       <div class="footer-note" style="margin-top:22px">
-        <span>© 2026 DYPOL LABS</span>
+        <span>© 2026 DYPOL LABS · <a href="https://github.com/rstmcsoch/dypol-creator-console" target="_blank" rel="noopener noreferrer" style="color:inherit">MIT Open Source</a></span>
       </div>
     </form>
   </div>
@@ -60,8 +73,8 @@
   <div id="app-root" class="app-shell" hidden>
     <aside class="sidebar" id="sidebar">
       <div class="sidebar__brand">
-        <div class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M8 5.5v13l11-6.5z" fill="#fff"/></svg>
+        <div class="brand-mark brand-mark--sidebar" aria-hidden="true">
+          <img class="brand-mark__img" src="/assets/img/dypol-logo-192.png" alt="" width="30" height="30" />
         </div>
         <div>
           <div class="brand-name">Creator Console</div>
@@ -79,7 +92,9 @@
     <div class="main">
       <header class="topbar">
         <div class="topbar__brand" aria-hidden="true">
-          <div class="brand-mark brand-mark--sm"><svg viewBox="0 0 24 24" fill="none"><path d="M8 5.5v13l11-6.5z" fill="#fff"/></svg></div>
+          <div class="brand-mark brand-mark--sm">
+            <img class="brand-mark__img" src="/assets/img/dypol-logo-192.png" alt="" width="24" height="24" />
+          </div>
         </div>
         <div class="topbar__title" id="topbar-title">Home</div>
         <div class="topbar__spacer"></div>

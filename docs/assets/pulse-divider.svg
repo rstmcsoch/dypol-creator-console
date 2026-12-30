@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 10" width="1200" height="10" aria-hidden="true">
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F6D451" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#F6D451" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#FF7A00" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#FF4500" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FF4500" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="runner" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="4" width="1200" height="2" rx="1" fill="url(#divGrad)"/>
+  <rect x="-180" y="3" width="180" height="4" rx="2" fill="url(#runner)">
+    <animate attributeName="x" from="-180" to="1200" dur="3.6s" repeatCount="indefinite"/>
+  </rect>
+</svg>

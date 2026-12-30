@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability (Private Advisory)
+    url: https://github.com/rstmcsoch/dypol-creator-console/security/advisories/new
+    about: Please report security issues privately instead of opening a public issue.
+  - name: Live Console Deployment
+    url: https://dypol-creator-console.pages.dev
+    about: Access the deployed DYPOL Creator Console.

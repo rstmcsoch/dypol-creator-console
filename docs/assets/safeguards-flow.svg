@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 156" width="1120" height="156" role="img" aria-label="Five-layer publishing safeguards">
+  <defs>
+    <style>
+      .t { font: 700 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #FFFFFF; }
+      .s { font: 400 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #B7B2A5; }
+      .n { font: 700 11px monospace; fill: #191814; }
+      .pulse1 { animation: p 5s ease-in-out infinite 0s; }
+      .pulse2 { animation: p 5s ease-in-out infinite 0.9s; }
+      .pulse3 { animation: p 5s ease-in-out infinite 1.8s; }
+      .pulse4 { animation: p 5s ease-in-out infinite 2.7s; }
+      .pulse5 { animation: p 5s ease-in-out infinite 3.6s; }
+      @keyframes p { 0%,70%,100% { stroke: #3E3A2F; } 20%,45% { stroke: #F6D451; } }
+      @media (prefers-reduced-motion: reduce) { .pulse1,.pulse2,.pulse3,.pulse4,.pulse5 { animation: none; } }
+    </style>
+  </defs>
+  <rect width="1120" height="156" rx="18" fill="#181713" stroke="#333028" stroke-width="1.5"/>
+  <text x="28" y="28" style="font:600 10.5px -apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;fill:#F6D451;letter-spacing:1.8px">5-LAYER PUBLISHING SAFEGUARDS · EVERY UPLOAD PASSES ALL FIVE</text>
+
+  <!-- Step 1 -->
+  <g transform="translate(28, 46)">
+    <rect class="pulse1" width="194" height="86" rx="13" fill="#23211B" stroke="#3E3A2F" stroke-width="1.8"/>
+    <circle cx="24" cy="24" r="11" fill="#F6D451"/><text x="24" y="28" text-anchor="middle" class="n">1</text>
+    <text x="44" y="28" class="t">Topic Dedupe</text>
+    <text x="14" y="54" class="s">Normalized title matching</text>
+    <text x="14" y="70" class="s">across both engines</text>
+  </g>
+  <path d="M 226 89 L 240 89" stroke="#F6D451" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Step 2 -->
+  <g transform="translate(245, 46)">
+    <rect class="pulse2" width="194" height="86" rx="13" fill="#23211B" stroke="#3E3A2F" stroke-width="1.8"/>
+    <circle cx="24" cy="24" r="11" fill="#FFC131"/><text x="24" y="28" text-anchor="middle" class="n">2</text>
+    <text x="44" y="28" class="t">Upload Registry</text>
+    <text x="14" y="54" class="s">Re-syncs existing IDs</text>
+    <text x="14" y="70" class="s">never double-uploads</text>
+  </g>
+  <path d="M 443 89 L 457 89" stroke="#FFA81A" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Step 3 -->
+  <g transform="translate(462, 46)">
+    <rect class="pulse3" width="194" height="86" rx="13" fill="#23211B" stroke="#3E3A2F" stroke-width="1.8"/>
+    <circle cx="24" cy="24" r="11" fill="#FF9212"/><text x="24" y="28" text-anchor="middle" class="n">3</text>
+    <text x="44" y="28" class="t">Atomic Lock</text>
+    <text x="14" y="54" class="s">Blocks concurrent clicks</text>
+    <text x="14" y="70" class="s">and overlapping publishes</text>
+  </g>
+  <path d="M 660 89 L 674 89" stroke="#FF7A12" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Step 4 -->
+  <g transform="translate(679, 46)">
+    <rect class="pulse4" width="194" height="86" rx="13" fill="#23211B" stroke="#3E3A2F" stroke-width="1.8"/>
+    <circle cx="24" cy="24" r="11" fill="#FF6B0A"/><text x="24" y="28" text-anchor="middle" class="n">4</text>
+    <text x="44" y="28" class="t">Daily Cap Ledger</text>
+    <text x="14" y="54" class="s">Hard daily upload limit</text>
+    <text x="14" y="70" class="s">deleting never frees cap</text>
+  </g>
+  <path d="M 877 89 L 891 89" stroke="#FF4E00" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Step 5 -->
+  <g transform="translate(896, 46)">
+    <rect class="pulse5" width="196" height="86" rx="13" fill="#23211B" stroke="#3E3A2F" stroke-width="1.8"/>
+    <circle cx="24" cy="24" r="11" fill="#FF4500"/><text x="24" y="28" text-anchor="middle" class="n">5</text>
+    <text x="44" y="28" class="t">Review Gate</text>
+    <text x="14" y="54" class="s">Approval + QC check</text>
+    <text x="14" y="70" class="s">defaults to private</text>
+  </g>
+</svg>
